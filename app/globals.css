@@ -52,12 +52,40 @@ h1 {
   line-height: 1.5;
 }
 
+input[type=text] {
+  border: 2px solid grey;
+}
+
+button {
+  background-color: grey;
+  color: white;
+  border: 1px solid black;
+}
+
 .card {
   padding: 22px;
   background: white;
   border: 1px solid #e8e8e8;
   border-radius: 20px;
   box-shadow: 0 6px 24px rgba(0, 0, 0, 0.04);
+  margin-top: 20px;
+}
+
+.card-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.card-details {
+    flex: 1;
+}
+
+.card-content img {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
 }
 
 .card h2 {
